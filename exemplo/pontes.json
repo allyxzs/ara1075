@@ -1,0 +1,39 @@
+{
+  "bridges": [
+    {
+      "name": "Ponte Aurora",
+      "span_m": 420,
+      "vibration_mm_s": 7.8,
+      "load_pct": 96,
+      "inspection_days_ago": 820
+    },
+    {
+      "name": "Ponte do Farol",
+      "span_m": 260,
+      "vibration_mm_s": 4.9,
+      "load_pct": 88,
+      "inspection_days_ago": 410
+    },
+    {
+      "name": "Ponte Serra Azul",
+      "span_m": 180,
+      "vibration_mm_s": 2.9,
+      "load_pct": 74,
+      "inspection_days_ago": 200
+    },
+    {
+      "name": "Ponte Jardim",
+      "span_m": 95,
+      "vibration_mm_s": 1.4,
+      "load_pct": 52,
+      "inspection_days_ago": 90
+    },
+    {
+      "name": "Ponte do Porto",
+      "span_m": 310,
+      "vibration_mm_s": 5.6,
+      "load_pct": 91,
+      "inspection_days_ago": 150
+    }
+  ]
+}
